@@ -2,7 +2,7 @@
 
 Pay special attention to the following contests when modifying the crawler:
 
-* [100002](http://codeforces.com/gym/100002) Sometimes &lt;div&rt; for input/output can have other attributes
+* [100002](http://codeforces.com/gym/100002) Sometimes &lt;div&gt; for input/output can have other attributes
 * [100014](http://codeforces.com/gym/100014) Problem labels not starting from A
 * [100070](http://codeforces.com/gym/100070) Multiple attachments
 * [100513](http://codeforces.com/gym/100513) Some problems links to pdf, while others not
